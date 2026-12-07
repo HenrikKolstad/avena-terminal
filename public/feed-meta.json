@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T10:28:09.034Z",
+  "generated_at": "2026-12-07T16:52:49.636Z",
   "generated_date": "2026-12-07",
-  "listings": 2056,
+  "listings": 2058,
   "source": "avena-capture",
-  "source_sha256": "4a2f56532db0143e349ed695c818eecbf509e1a7d49f350c15721a2cf1ace113",
-  "source_bytes": 104828519,
-  "source_first_seen_at": "2026-12-07T10:28:09.034Z",
-  "content_sha256": "84ed13747c0ee0e021d1433183c698abb9fb6771138dc20632c02e38903caa66",
-  "content_refs": 2056,
-  "content_first_seen_at": "2026-12-05T09:43:19.472Z",
-  "origin_last_modified": "Sun, 06 Dec 2026 22:38:27 GMT"
+  "source_sha256": "14f8bf76865d06b30954b2620846c4b968176552e20224f955a3446334514072",
+  "source_bytes": 104907058,
+  "source_first_seen_at": "2026-12-07T16:52:49.636Z",
+  "content_sha256": "73008f678a2d5f9cf4ea3a89d2a7987c43d7a0d4cb3af97674979524be4249b0",
+  "content_refs": 2058,
+  "content_first_seen_at": "2026-12-07T16:52:49.636Z",
+  "origin_last_modified": "Mon, 07 Dec 2026 14:54:26 GMT"
 }
