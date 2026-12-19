@@ -1,8 +1,8 @@
 {
   "name": "Avena listing absorption",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "windowDays": 30,
-  "windowStart": "2026-11-18",
+  "windowStart": "2026-11-19",
   "seriesStart": "2026-08-05",
   "knownGaps": [
     {
@@ -11,104 +11,104 @@
     }
   ],
   "coverage": {
-    "listingsObserved": 2550,
-    "live": 2092,
+    "listingsObserved": 2555,
+    "live": 2095,
     "developments": 872,
     "towns": 100,
-    "exitsSinceStart": 458,
+    "exitsSinceStart": 460,
     "exitsInGap": 35,
-    "priceMovesSinceStart": 1328
+    "priceMovesSinceStart": 1331
   },
   "coast": {
     "key": "all",
     "label": "All covered markets",
     "region": null,
-    "live": 2092,
-    "exitsWindow": 104,
-    "exitsSinceStart": 458,
-    "newWindow": 110,
+    "live": 2095,
+    "exitsWindow": 103,
+    "exitsSinceStart": 460,
+    "newWindow": 112,
     "absorptionPct30d": 4.7,
-    "monthsOfSupply": 20.1,
-    "cutsWindow": 120,
-    "risesWindow": 159,
-    "cutBreadthPct": 5.3,
+    "monthsOfSupply": 20.3,
+    "cutsWindow": 117,
+    "risesWindow": 147,
+    "cutBreadthPct": 5.1,
     "medianCutPct": -5,
-    "medianRisePct": 3.9,
-    "medianPm2": 5631,
-    "medianDaysListed": 254
+    "medianRisePct": 4,
+    "medianPm2": 5630,
+    "medianDaysListed": 255
   },
   "regions": [
     {
       "key": "costa-del-sol",
       "label": "costa-del-sol",
       "region": "costa-del-sol",
-      "live": 915,
-      "exitsWindow": 43,
-      "exitsSinceStart": 171,
+      "live": 914,
+      "exitsWindow": 44,
+      "exitsSinceStart": 172,
       "newWindow": 39,
-      "absorptionPct30d": 4.5,
-      "monthsOfSupply": 21.3,
-      "cutsWindow": 53,
-      "risesWindow": 48,
-      "cutBreadthPct": 5.5,
-      "medianCutPct": -6.4,
+      "absorptionPct30d": 4.6,
+      "monthsOfSupply": 20.8,
+      "cutsWindow": 52,
+      "risesWindow": 46,
+      "cutBreadthPct": 5.4,
+      "medianCutPct": -6.5,
       "medianRisePct": 5.7,
-      "medianPm2": 6802,
-      "medianDaysListed": 254
+      "medianPm2": 6800,
+      "medianDaysListed": 255
     },
     {
       "key": "cb-south",
       "label": "cb-south",
       "region": "cb-south",
-      "live": 566,
+      "live": 571,
       "exitsWindow": 32,
       "exitsSinceStart": 123,
-      "newWindow": 14,
-      "absorptionPct30d": 5.4,
-      "monthsOfSupply": 17.7,
-      "cutsWindow": 27,
-      "risesWindow": 59,
-      "cutBreadthPct": 3.8,
+      "newWindow": 19,
+      "absorptionPct30d": 5.3,
+      "monthsOfSupply": 17.8,
+      "cutsWindow": 26,
+      "risesWindow": 57,
+      "cutBreadthPct": 3.6,
       "medianCutPct": -1.5,
-      "medianRisePct": 3.3,
+      "medianRisePct": 3.4,
       "medianPm2": 4600,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "costa-calida",
       "label": "costa-calida",
       "region": "costa-calida",
       "live": 340,
-      "exitsWindow": 12,
+      "exitsWindow": 10,
       "exitsSinceStart": 76,
       "newWindow": 23,
-      "absorptionPct30d": 3.4,
-      "monthsOfSupply": 28.3,
+      "absorptionPct30d": 2.9,
+      "monthsOfSupply": 34,
       "cutsWindow": 20,
-      "risesWindow": 30,
+      "risesWindow": 26,
       "cutBreadthPct": 5.7,
       "medianCutPct": -5.2,
       "medianRisePct": 4.1,
       "medianPm2": 4421,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "cb-north",
       "label": "cb-north",
       "region": "cb-north",
-      "live": 271,
+      "live": 270,
       "exitsWindow": 17,
-      "exitsSinceStart": 88,
-      "newWindow": 34,
+      "exitsSinceStart": 89,
+      "newWindow": 31,
       "absorptionPct30d": 5.9,
       "monthsOfSupply": 15.9,
-      "cutsWindow": 20,
-      "risesWindow": 22,
-      "cutBreadthPct": 6.9,
-      "medianCutPct": -5.6,
-      "medianRisePct": 3.3,
-      "medianPm2": 6060,
-      "medianDaysListed": 262
+      "cutsWindow": 19,
+      "risesWindow": 18,
+      "cutBreadthPct": 6.6,
+      "medianCutPct": -5.5,
+      "medianRisePct": 4.1,
+      "medianPm2": 6067,
+      "medianDaysListed": 263
     }
   ],
   "towns": [
@@ -123,48 +123,48 @@
       "absorptionPct30d": 5.6,
       "monthsOfSupply": 16.9,
       "cutsWindow": 15,
-      "risesWindow": 8,
+      "risesWindow": 7,
       "cutBreadthPct": 6,
       "medianCutPct": -9.4,
-      "medianRisePct": 7.5,
+      "medianRisePct": 5.6,
       "medianPm2": 6555,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Mijas",
       "label": "Mijas",
       "region": "costa-del-sol",
-      "live": 199,
-      "exitsWindow": 5,
-      "exitsSinceStart": 32,
+      "live": 198,
+      "exitsWindow": 6,
+      "exitsSinceStart": 33,
       "newWindow": 8,
-      "absorptionPct30d": 2.5,
-      "monthsOfSupply": 39.8,
+      "absorptionPct30d": 2.9,
+      "monthsOfSupply": 33,
       "cutsWindow": 17,
-      "risesWindow": 13,
+      "risesWindow": 12,
       "cutBreadthPct": 8.3,
       "medianCutPct": -4.3,
-      "medianRisePct": 3,
-      "medianPm2": 6682,
-      "medianDaysListed": 254
+      "medianRisePct": 4.2,
+      "medianPm2": 6657,
+      "medianDaysListed": 255
     },
     {
       "key": "Torrevieja",
       "label": "Torrevieja",
       "region": "cb-south",
-      "live": 115,
+      "live": 120,
       "exitsWindow": 13,
       "exitsSinceStart": 29,
-      "newWindow": 1,
-      "absorptionPct30d": 10.2,
-      "monthsOfSupply": 8.8,
+      "newWindow": 6,
+      "absorptionPct30d": 9.8,
+      "monthsOfSupply": 9.2,
       "cutsWindow": 0,
       "risesWindow": 11,
       "cutBreadthPct": 0,
       "medianCutPct": null,
-      "medianRisePct": 3.8,
-      "medianPm2": 5133,
-      "medianDaysListed": 262
+      "medianRisePct": 6,
+      "medianPm2": 5084,
+      "medianDaysListed": 263
     },
     {
       "key": "Fuengirola",
@@ -182,7 +182,7 @@
       "medianCutPct": -6.3,
       "medianRisePct": 7.7,
       "medianPm2": 7423,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Pilar de La Horadada",
@@ -200,7 +200,7 @@
       "medianCutPct": -4.4,
       "medianRisePct": 4.8,
       "medianPm2": 4939,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Los Alcazares",
@@ -218,7 +218,7 @@
       "medianCutPct": -6.8,
       "medianRisePct": 3.6,
       "medianPm2": 4694,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Marbella",
@@ -230,13 +230,13 @@
       "newWindow": 2,
       "absorptionPct30d": 3.7,
       "monthsOfSupply": 26.3,
-      "cutsWindow": 3,
+      "cutsWindow": 1,
       "risesWindow": 3,
-      "cutBreadthPct": 3.7,
-      "medianCutPct": -3.5,
+      "cutBreadthPct": 1.2,
+      "medianCutPct": -3.9,
       "medianRisePct": 20.3,
       "medianPm2": 8462,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Finestrat",
@@ -245,7 +245,7 @@
       "live": 58,
       "exitsWindow": 3,
       "exitsSinceStart": 22,
-      "newWindow": 2,
+      "newWindow": 1,
       "absorptionPct30d": 4.9,
       "monthsOfSupply": 19.3,
       "cutsWindow": 4,
@@ -254,7 +254,7 @@
       "medianCutPct": -1.1,
       "medianRisePct": 6.4,
       "medianPm2": 5842,
-      "medianDaysListed": 197
+      "medianDaysListed": 198
     },
     {
       "key": "Guardamar del Segura",
@@ -267,30 +267,30 @@
       "absorptionPct30d": 1.8,
       "monthsOfSupply": 54,
       "cutsWindow": 1,
-      "risesWindow": 10,
+      "risesWindow": 7,
       "cutBreadthPct": 1.8,
       "medianCutPct": -10.1,
-      "medianRisePct": 0.8,
+      "medianRisePct": 1.4,
       "medianPm2": 4857,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Torre Pacheco",
       "label": "Torre Pacheco",
       "region": "costa-calida",
       "live": 46,
-      "exitsWindow": 3,
+      "exitsWindow": 1,
       "exitsSinceStart": 15,
       "newWindow": 1,
-      "absorptionPct30d": 6.1,
-      "monthsOfSupply": 15.3,
+      "absorptionPct30d": 2.1,
+      "monthsOfSupply": 46,
       "cutsWindow": 1,
       "risesWindow": 2,
-      "cutBreadthPct": 2,
+      "cutBreadthPct": 2.1,
       "medianCutPct": -1.8,
       "medianRisePct": 1.1,
       "medianPm2": 4187,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "San Pedro del Pinatar",
@@ -308,7 +308,7 @@
       "medianCutPct": -4.5,
       "medianRisePct": 6.7,
       "medianPm2": 4341,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Casares",
@@ -326,7 +326,7 @@
       "medianCutPct": -6.4,
       "medianRisePct": 6.8,
       "medianPm2": 5989,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Benijofar",
@@ -344,7 +344,7 @@
       "medianCutPct": -1.4,
       "medianRisePct": 2.6,
       "medianPm2": 4708,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Manilva",
@@ -356,13 +356,13 @@
       "newWindow": 0,
       "absorptionPct30d": 2.5,
       "monthsOfSupply": 39,
-      "cutsWindow": 2,
+      "cutsWindow": 3,
       "risesWindow": 2,
-      "cutBreadthPct": 5,
-      "medianCutPct": -5.8,
+      "cutBreadthPct": 7.5,
+      "medianCutPct": -3.4,
       "medianRisePct": 5.6,
       "medianPm2": 6130,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Villajoyosa",
@@ -380,7 +380,7 @@
       "medianCutPct": -13.4,
       "medianRisePct": 1.6,
       "medianPm2": 6538,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Algorfa",
@@ -393,12 +393,12 @@
       "absorptionPct30d": 0,
       "monthsOfSupply": null,
       "cutsWindow": 0,
-      "risesWindow": 1,
+      "risesWindow": 2,
       "cutBreadthPct": 0,
       "medianCutPct": null,
-      "medianRisePct": 0.6,
+      "medianRisePct": 0.7,
       "medianPm2": 4919,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Benahavís",
@@ -416,7 +416,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 9842,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "San Miguel de Salinas",
@@ -434,7 +434,7 @@
       "medianCutPct": null,
       "medianRisePct": 3.9,
       "medianPm2": 4081,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Málaga",
@@ -452,7 +452,7 @@
       "medianCutPct": -16.3,
       "medianRisePct": 7.7,
       "medianPm2": 7773,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Benalmádena",
@@ -470,7 +470,7 @@
       "medianCutPct": null,
       "medianRisePct": 4.2,
       "medianPm2": 6409,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Pinoso",
@@ -488,7 +488,7 @@
       "medianCutPct": -0.5,
       "medianRisePct": 2.4,
       "medianPm2": 3270,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Polop",
@@ -506,25 +506,25 @@
       "medianCutPct": -7,
       "medianRisePct": 5.8,
       "medianPm2": 6236,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Alicante",
       "label": "Alicante",
       "region": "cb-north",
-      "live": 22,
+      "live": 21,
       "exitsWindow": 4,
-      "exitsSinceStart": 8,
+      "exitsSinceStart": 9,
       "newWindow": 10,
-      "absorptionPct30d": 15.4,
-      "monthsOfSupply": 5.5,
-      "cutsWindow": 6,
+      "absorptionPct30d": 16,
+      "monthsOfSupply": 5.3,
+      "cutsWindow": 5,
       "risesWindow": 0,
-      "cutBreadthPct": 23.1,
-      "medianCutPct": -7.1,
+      "cutBreadthPct": 20,
+      "medianCutPct": -8.1,
       "medianRisePct": null,
-      "medianPm2": 4725,
-      "medianDaysListed": 95
+      "medianPm2": 4752,
+      "medianDaysListed": 55
     },
     {
       "key": "Orihuela Costa",
@@ -542,7 +542,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 6400,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Torremolinos",
@@ -560,7 +560,7 @@
       "medianCutPct": -6.5,
       "medianRisePct": 5.6,
       "medianPm2": 7370,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Rojales",
@@ -578,7 +578,7 @@
       "medianCutPct": null,
       "medianRisePct": 0.2,
       "medianPm2": 4757,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Baños y Mendigo",
@@ -591,12 +591,12 @@
       "absorptionPct30d": 9.1,
       "monthsOfSupply": 10,
       "cutsWindow": 1,
-      "risesWindow": 3,
+      "risesWindow": 0,
       "cutBreadthPct": 4.5,
       "medianCutPct": -7.5,
-      "medianRisePct": 3.9,
+      "medianRisePct": null,
       "medianPm2": 4764,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "San Javier",
@@ -614,7 +614,7 @@
       "medianCutPct": null,
       "medianRisePct": 3.9,
       "medianPm2": 4714,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "la Nucia",
@@ -632,7 +632,7 @@
       "medianCutPct": -0.8,
       "medianRisePct": 3.4,
       "medianPm2": 6105,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "San Roque",
@@ -650,7 +650,7 @@
       "medianCutPct": null,
       "medianRisePct": 5.8,
       "medianPm2": 5832,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Calpe",
@@ -668,7 +668,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 8252,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "El Campello",
@@ -686,7 +686,7 @@
       "medianCutPct": -15.4,
       "medianRisePct": 16.8,
       "medianPm2": 6462,
-      "medianDaysListed": 83
+      "medianDaysListed": 84
     },
     {
       "key": "Vélez Málaga",
@@ -704,7 +704,7 @@
       "medianCutPct": -2.7,
       "medianRisePct": 5.9,
       "medianPm2": 5986,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Jávea Xàbia",
@@ -722,7 +722,7 @@
       "medianCutPct": null,
       "medianRisePct": 9.1,
       "medianPm2": 7944,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "El Verger",
@@ -740,7 +740,7 @@
       "medianCutPct": null,
       "medianRisePct": 2.2,
       "medianPm2": 5465,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Santa Pola",
@@ -758,7 +758,7 @@
       "medianCutPct": null,
       "medianRisePct": 4,
       "medianPm2": 4295,
-      "medianDaysListed": 71
+      "medianDaysListed": 72
     },
     {
       "key": "Orihuela",
@@ -776,7 +776,7 @@
       "medianCutPct": null,
       "medianRisePct": 2.8,
       "medianPm2": 4662,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Fuente Álamo",
@@ -794,7 +794,7 @@
       "medianCutPct": -1.2,
       "medianRisePct": 2.5,
       "medianPm2": 3899,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "La Manga del Mar Menor",
@@ -812,7 +812,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4649,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "San Pedro De Alcantara",
@@ -830,7 +830,7 @@
       "medianCutPct": -7.4,
       "medianRisePct": 0.3,
       "medianPm2": 8865,
-      "medianDaysListed": 132
+      "medianDaysListed": 133
     },
     {
       "key": "rincon de la victoria",
@@ -848,7 +848,7 @@
       "medianCutPct": -3.9,
       "medianRisePct": 14.1,
       "medianPm2": 5176,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Aguilas",
@@ -866,7 +866,7 @@
       "medianCutPct": -0.2,
       "medianRisePct": null,
       "medianPm2": 5343,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Alhama De Murcia",
@@ -884,7 +884,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4202,
-      "medianDaysListed": 122
+      "medianDaysListed": 123
     },
     {
       "key": "La Manga Club",
@@ -902,7 +902,7 @@
       "medianCutPct": -2.5,
       "medianRisePct": null,
       "medianPm2": 5158,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Puerto de Mazarron",
@@ -920,7 +920,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3753,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Monforte del Cid",
@@ -938,7 +938,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3912,
-      "medianDaysListed": 1
+      "medianDaysListed": 2
     },
     {
       "key": "Hondón de las Nieves",
@@ -956,7 +956,7 @@
       "medianCutPct": -16.7,
       "medianRisePct": null,
       "medianPm2": 2933,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "La Linea De La Concepcion",
@@ -974,7 +974,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 6751,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Ciudad Quesada",
@@ -992,7 +992,7 @@
       "medianCutPct": null,
       "medianRisePct": 4.6,
       "medianPm2": 4743,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Mazarron",
@@ -1010,7 +1010,7 @@
       "medianCutPct": null,
       "medianRisePct": 4.3,
       "medianPm2": 2677,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Benissa",
@@ -1028,7 +1028,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 9601,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Dolores",
@@ -1046,7 +1046,7 @@
       "medianCutPct": -6.3,
       "medianRisePct": 12,
       "medianPm2": 3999,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Aspe",
@@ -1064,7 +1064,7 @@
       "medianCutPct": -0.6,
       "medianRisePct": 3.2,
       "medianPm2": 3579,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Cartagena",
@@ -1082,7 +1082,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4932,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "San Fulgencio",
@@ -1100,7 +1100,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4158,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Mutxamel",
@@ -1118,7 +1118,7 @@
       "medianCutPct": -0.1,
       "medianRisePct": null,
       "medianPm2": 4727,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "La Romana",
@@ -1136,7 +1136,7 @@
       "medianCutPct": null,
       "medianRisePct": 4.4,
       "medianPm2": 3588,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Formentera del Segura",
@@ -1154,7 +1154,7 @@
       "medianCutPct": -3,
       "medianRisePct": 2.8,
       "medianPm2": 4175,
-      "medianDaysListed": 52
+      "medianDaysListed": 53
     },
     {
       "key": "Almuñecar",
@@ -1172,7 +1172,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4987,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Cox",
@@ -1190,7 +1190,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3500,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Moraira_Teulada",
@@ -1208,7 +1208,7 @@
       "medianCutPct": null,
       "medianRisePct": 4.8,
       "medianPm2": 7967,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Torrox",
@@ -1226,7 +1226,7 @@
       "medianCutPct": -8.9,
       "medianRisePct": 5.4,
       "medianPm2": 4975,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Daya Nueva",
@@ -1238,13 +1238,13 @@
       "newWindow": 1,
       "absorptionPct30d": 0,
       "monthsOfSupply": null,
-      "cutsWindow": 1,
+      "cutsWindow": 0,
       "risesWindow": 0,
-      "cutBreadthPct": 20,
-      "medianCutPct": -5,
+      "cutBreadthPct": 0,
+      "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3999,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Denia",
@@ -1262,7 +1262,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 6530,
-      "medianDaysListed": 199
+      "medianDaysListed": 200
     },
     {
       "key": "Ojen",
@@ -1280,7 +1280,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 8622,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Bigastro",
@@ -1298,7 +1298,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3067,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Benidorm",
@@ -1316,7 +1316,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 8780,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Los Montesinos",
@@ -1334,7 +1334,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4182,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Altea",
@@ -1352,7 +1352,7 @@
       "medianCutPct": -5.7,
       "medianRisePct": null,
       "medianPm2": 7778,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "La Marina",
@@ -1370,7 +1370,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4211,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Sotogrande",
@@ -1388,7 +1388,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 5761,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Alfas del Pi",
@@ -1406,7 +1406,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4883,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Penaguila",
@@ -1419,12 +1419,12 @@
       "absorptionPct30d": 0,
       "monthsOfSupply": null,
       "cutsWindow": 0,
-      "risesWindow": 4,
+      "risesWindow": 0,
       "cutBreadthPct": 0,
       "medianCutPct": null,
-      "medianRisePct": 2.1,
+      "medianRisePct": null,
       "medianPm2": 3860,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Catral",
@@ -1442,7 +1442,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 2760,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Istán",
@@ -1460,7 +1460,7 @@
       "medianCutPct": null,
       "medianRisePct": 2.1,
       "medianPm2": 5722,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Lorca",
@@ -1478,7 +1478,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3493,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Avileses",
@@ -1496,7 +1496,7 @@
       "medianCutPct": -4.4,
       "medianRisePct": 4.6,
       "medianPm2": 2422,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Benitachell",
@@ -1514,7 +1514,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3833,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Calasparra",
@@ -1532,7 +1532,7 @@
       "medianCutPct": null,
       "medianRisePct": 2.7,
       "medianPm2": 3750,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Yecla",
@@ -1550,7 +1550,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 2424,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Jacarilla",
@@ -1568,7 +1568,7 @@
       "medianCutPct": null,
       "medianRisePct": 1.2,
       "medianPm2": 2698,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Benejúzar",
@@ -1586,7 +1586,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4253,
-      "medianDaysListed": 199
+      "medianDaysListed": 200
     },
     {
       "key": "Sucina",
@@ -1604,7 +1604,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4958,
-      "medianDaysListed": 136
+      "medianDaysListed": 137
     },
     {
       "key": "Monda",
@@ -1640,7 +1640,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 5542,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Fortuna",
@@ -1658,7 +1658,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 2917,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Els Poblets",
@@ -1689,12 +1689,12 @@
       "absorptionPct30d": 0,
       "monthsOfSupply": null,
       "cutsWindow": 1,
-      "risesWindow": 1,
+      "risesWindow": 0,
       "cutBreadthPct": 50,
       "medianCutPct": -4.2,
-      "medianRisePct": 4.4,
+      "medianRisePct": null,
       "medianPm2": 4184,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "La Union",
@@ -1712,7 +1712,7 @@
       "medianCutPct": null,
       "medianRisePct": 10.2,
       "medianPm2": 3105,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Cabo de Palos",
@@ -1730,7 +1730,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 13636,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Alhaurín De La Torre",
@@ -1748,7 +1748,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3554,
-      "medianDaysListed": 124
+      "medianDaysListed": 125
     },
     {
       "key": "Molina De Segura",
@@ -1775,7 +1775,7 @@
       "live": 2,
       "exitsWindow": 0,
       "exitsSinceStart": 0,
-      "newWindow": 2,
+      "newWindow": 0,
       "absorptionPct30d": 0,
       "monthsOfSupply": null,
       "cutsWindow": 0,
@@ -1784,7 +1784,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 8924,
-      "medianDaysListed": 30
+      "medianDaysListed": 31
     },
     {
       "key": "Los Urrutias",
@@ -1802,7 +1802,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3840,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Los Nietos",
@@ -1820,7 +1820,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3408,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Almoradi",
@@ -1838,7 +1838,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 3249,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Rafal",
@@ -1856,7 +1856,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 4150,
-      "medianDaysListed": 262
+      "medianDaysListed": 263
     },
     {
       "key": "Mojacar",
@@ -1892,7 +1892,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 6580,
-      "medianDaysListed": 254
+      "medianDaysListed": 255
     },
     {
       "key": "Lliber",
@@ -1910,7 +1910,7 @@
       "medianCutPct": null,
       "medianRisePct": null,
       "medianPm2": 6268,
-      "medianDaysListed": 100
+      "medianDaysListed": 101
     }
   ],
   "weekly": [
@@ -2087,12 +2087,12 @@
     },
     {
       "week": "2026-12-14",
-      "daysObserved": 5,
-      "exits": 31,
-      "newListings": 32,
-      "cuts": 19,
-      "rises": 17,
-      "medianCutPct": -8.1
+      "daysObserved": 6,
+      "exits": 33,
+      "newListings": 37,
+      "cuts": 20,
+      "rises": 19,
+      "medianCutPct": -7.8
     }
   ],
   "methodology": [
