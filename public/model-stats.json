@@ -2,17 +2,17 @@
   "model_version": "avm-runtime-v1",
   "sample": "live Avena book (asking prices)",
   "in_sample": true,
-  "n_scored": 2092,
+  "n_scored": 2095,
   "n_skipped": 0,
-  "mape_pct": 21.76,
-  "rmse_pct": 42.97,
-  "median_abs_error_pct": 15.67,
+  "mape_pct": 21.8,
+  "rmse_pct": 42.99,
+  "median_abs_error_pct": 15.71,
   "within_10_pct": 34.3,
   "within_20_pct": 60.5,
-  "mean_bias_pct": 3.02,
+  "mean_bias_pct": 3.07,
   "caveats": [
     "In-sample: town × type medians are drawn from the same book, so each listing contributes to its own baseline. Out-of-sample error is higher.",
     "Target is asking price, not registered transaction price. Spanish coastal new-build transaction prices are not publicly available at listing level."
   ],
-  "computed_at": "2026-12-18T11:11:35.187Z"
+  "computed_at": "2026-12-19T06:53:02.857Z"
 }
